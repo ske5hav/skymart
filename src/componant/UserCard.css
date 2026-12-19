@@ -1,0 +1,165 @@
+
+/* Main Product Card */
+
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 750px;
+  padding: 22px;
+  margin: 18px auto;
+   background: linear-gradient(
+    135deg,
+    #050505 0%,
+    #101d16 40%,
+    #064e2b 75%,
+    #020d07 100%
+  );
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+/* Card Hover */
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
+  border-color: #011b03;
+}
+
+/* Product Image */
+
+.user-avatar {
+  width: 145px;
+  height: 145px;
+  min-width: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  background: #064326;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.user-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.user-card:hover .user-avatar img {
+  transform: scale(1.1);
+}
+
+/* Product Details */
+
+.user-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.user-details h3 {
+  color: #f5f7fc;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.user-details p {
+  color: #777;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+/* Product Price */
+
+.user-details p:nth-of-type(2) {
+  color: #0bcb1e;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* Remove Button */
+
+.user-details button {
+  margin-top: 12px;
+  padding: 10px 22px;
+  background: #185631;
+  color: #dc4444;
+  border: 1px solid #ffd5d5;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.user-details button:hover {
+  background: #dc4444;
+  color: #ffffff;
+  border-color: #dc4444;
+  transform: translateY(-2px);
+}
+
+.user-details button:active {
+  transform: scale(0.96);
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+  .user-card {
+    gap: 15px;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .user-avatar {
+    width: 105px;
+    height: 115px;
+    min-width: 105px;
+    padding: 10px;
+  }
+
+  .user-details h3 {
+    font-size: 14px;
+  }
+
+  .user-details p {
+    font-size: 12px;
+  }
+
+  .user-details p:nth-of-type(2) {
+    font-size: 16px;
+  }
+
+  .user-details button {
+    padding: 8px 15px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .user-card {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .user-avatar {
+    width: 85px;
+    height: 100px;
+    min-width: 85px;
+  }
+
+  .user-details h3 {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,171 @@
+
+/* ==============================
+   CART PAGE
+================================ */
+
+.cart {
+  width: 100%;
+  min-height: 220px;
+  padding: 45px 6%;
+  background: linear-gradient(
+    135deg,
+    #050505 0%,
+    #101d16 40%,
+    #064e2b 75%,
+    #020d07 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Glow */
+
+.cart::before,
+.cart::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  background: #16a34a;
+  filter: blur(100px);
+  opacity: 0.25;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cart::before {
+  top: -130px;
+  left: -70px;
+}
+
+.cart::after {
+  bottom: -150px;
+  right: -70px;
+}
+
+/* Cart Heading */
+
+.cart h1 {
+  color: white;
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+
+.cart h1::first-letter {
+  color: #16a34a;
+}
+
+/* Total Products */
+
+.cart p {
+  color: #d1d5db;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin: 8px 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* Grand Total */
+
+.cart h3 {
+  color: #16a34a;
+  font-size: 25px;
+  font-weight: 800;
+  margin-top: 12px;
+  text-shadow: 0 0 15px #16a34a55;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==============================
+   CART CONTAINER
+================================ */
+
+.cartcantainor {
+
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  padding: 40px 25px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  animation: cartAppear 0.7s ease;
+}
+
+/* Cart Animation */
+
+@keyframes cartAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Empty Cart */
+
+.cart + h2 {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #16a34a;
+  background: #080d09;
+  font-size: 28px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  .cartcantainor {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cart {
+    min-height: 190px;
+    padding: 35px 15px;
+  }
+
+  .cart h1 {
+    font-size: 32px;
+  }
+
+  .cart p {
+    font-size: 14px;
+  }
+
+  .cart h3 {
+    font-size: 21px;
+  }
+
+  .cartcantainor {
+    padding: 25px 12px;
+    gap: 18px;
+  }
+
+  .cart + h2 {
+    font-size: 21px;
+  }
+}
